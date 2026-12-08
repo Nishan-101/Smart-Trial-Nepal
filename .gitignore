@@ -1,0 +1,67 @@
+# Unity .gitignore for Smart Trial Nepal
+# Keeps the project source and .meta files. Ignores folders Unity can rebuild.
+
+# Generated cache and temporary folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Editor and IDE files that are recreated on each computer
+.vs/
+.idea/
+.gradle/
+.consulo/
+ExportedObj/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Crash and diagnostic dumps
+sysinfo.txt
+*.log
+crashlytics-buildid.txt
+
+# Player and package build outputs
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# Addressables and Android streaming cache
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+/[Aa]ssets/[Ss]treamingAssets/aa.meta
+/[Aa]ssets/[Ss]treamingAssets/aa/*
+/[Ss]erver[Dd]ata/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Secrets — never commit credentials
+*.env
+*.pem
+*.key
+credentials.json
+secrets.json
